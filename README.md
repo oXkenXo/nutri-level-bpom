@@ -50,6 +50,19 @@ VLM (*vision-language model*) adalah model AI yang bisa membaca gambar sekaligus
 
 Jumlah data masih kecil sehingga rentang kepercayaannya lebar, dan data didominasi produk level B dan C.
 
-## Status Repo
+## Isi Repo
 
-README ini merangkum hasil penelitian. Notebook eksperimen (Kaggle), model YOLO, dan kode mesin aturan akan ditambahkan.
+| Path | Isi |
+|---|---|
+| `notebooks/nutrilevel_v9_colab.ipynb` | Notebook utama (Google Colab): YOLO 5-fold, OCR, Qwen, Gemini, mesin aturan, evaluasi, uji statistik |
+| `notebooks/nutrilevel_v9_qwen_colab.ipynb` | Run ulang Qwen2.5-VL-3B dengan bfloat16 (run pertama memakai 4-bit dan gagal membaca angka); memakai hasil Gemini, OCR, dan bobot YOLO dari run utama |
+| `hasil/` | Ringkasan hasil dari run utama: akurasi per konfigurasi, interval kepercayaan Wilson, uji McNemar, penandaan ragu, biaya dan waktu |
+
+Catatan: angka Qwen di file `hasil/` berasal dari run pertama (4-bit). Angka Qwen final di README ini (52,2% dan 26,9%) berasal dari run ulang bfloat16 di `nutrilevel_v9_qwen_colab.ipynb`.
+
+## Cara Menjalankan
+
+1. Buka notebook di Google Colab, pilih Runtime → T4 GPU.
+2. Simpan dataset (`nutrilevel_v3.zip`) di `MyDrive/nutrilevel/`. Dataset berisi foto produk dan belum diunggah ke repo ini.
+3. Tambahkan secret `GEMINI_API_KEY` di menu Secrets Colab (opsional; tanpa key, eksperimen Gemini dilewati).
+4. Jalankan semua sel (Run All).

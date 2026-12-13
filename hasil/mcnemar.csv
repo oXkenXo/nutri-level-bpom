@@ -1,0 +1,13 @@
+pasangan,hanya_kiri_benar,hanya_kanan_benar,p_value
+Gemini_crop_fallback vs Gemini_full,5,3,0.7266
+Qwen_crop_fallback vs Qwen_full,16,1,0.0003
+Gemini_crop_fallback vs Gemini_direct_rules,30,4,0.0
+Qwen_crop_fallback vs Qwen_direct_rules,8,29,0.0008
+Gemini_crop_fallback vs Qwen_crop_fallback,40,1,0.0
+Gemini_crop_fallback vs Baseline_selalu_C,21,3,0.0003
+Qwen_crop_fallback vs Baseline_selalu_C,8,29,0.0008
+Gemini_crop_fallback vs Gemini_crop_fallback_tanpa_penyajian,4,3,1.0
+Gemini_crop_fallback vs Gemini_crop_fallback_tanpa_laktosa,5,0,0.0625
+Qwen_crop_fallback vs Qwen_crop_fallback_tanpa_penyajian,1,2,1.0
+Qwen_crop_fallback vs Qwen_crop_fallback_tanpa_laktosa,0,0,1.0
+Qwen_crop_fallback vs OCR3_crop_lemak,16,4,0.0118

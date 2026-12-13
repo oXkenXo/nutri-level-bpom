@@ -1,0 +1,6 @@
+eksperimen,akurasi_semua,diputuskan_otomatis_%,akurasi_otomatis,akurasi_ditandai
+Qwen_full,9.0,6.0,75.0,4.8
+Qwen_crop_fallback,31.3,31.3,81.0,8.7
+Gemini_full,86.6,73.1,87.8,83.3
+Gemini_crop_fallback,89.6,71.6,93.8,78.9
+OCR3_crop_lemak,13.4,14.9,80.0,1.8

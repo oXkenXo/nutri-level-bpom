@@ -1,0 +1,18 @@
+eksperimen,A (n=1),B (n=23),C (n=42),D (n=1)
+Baseline_selalu_C,0.0,0.0,100.0,0.0
+OCR3_crop,0.0,17.4,4.8,0.0
+OCR3_crop_lemak,0.0,21.7,9.5,0.0
+Qwen_full,0.0,13.0,7.1,0.0
+Qwen_full_tanpa_penyajian,0.0,13.0,7.1,0.0
+Qwen_full_tanpa_laktosa,0.0,13.0,7.1,0.0
+Qwen_crop_fallback,0.0,34.8,31.0,0.0
+Qwen_crop_fallback_tanpa_penyajian,0.0,30.4,33.3,100.0
+Qwen_crop_fallback_tanpa_laktosa,0.0,34.8,31.0,0.0
+Qwen_direct_rules,0.0,0.0,100.0,0.0
+Gemini_full,100.0,87.0,88.1,0.0
+Gemini_full_tanpa_penyajian,100.0,87.0,78.6,100.0
+Gemini_full_tanpa_laktosa,100.0,73.9,90.5,0.0
+Gemini_crop_fallback,100.0,87.0,92.9,0.0
+Gemini_crop_fallback_tanpa_penyajian,100.0,87.0,88.1,100.0
+Gemini_crop_fallback_tanpa_laktosa,100.0,65.2,92.9,0.0
+Gemini_direct_rules,100.0,26.1,64.3,0.0
